@@ -209,6 +209,7 @@ cd web && npm run dev
 
 For detailed deployment instructions to production, refer to the step-by-step guide provided separately.
 
+https://golf-charity-platform-ebon.vercel.app/
 ---
 
 **Status**: Development & Testing Ready ✅
